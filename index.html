@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>나의 가을 옷장</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+<style>
+:root{--bg:#f7f3fb;--grid:rgba(255,255,255,.5);--surface:#f3eef1;--surface2:#fbf8fa;--field:#ffffff;--ink:#2d2640;--muted:#6b6080;--ol:#4a405c;--bar-ink:#ffffff;
+--hi:#ffffff;--lo:#b3a9ba;--dk:#4a405c;--sel:#7d8fe0;
+--pink:#e693ad;--pink2:#f6c3d2;--blue:#6f86d8;--blue2:#a9c0f2;--lilac:#a996dc;--lilac2:#d6c9f2;--mint:#5fb9c9;--mint2:#b6e8ef;--yellow:#e9b65e;--yellow2:#fbe0a6;--hot:#ef7fa3;--peach:#ef9f7c;--peach2:#ffd3bd;
+--ok:#1c6b45;--ok-soft:#d3f3e0;--miss:#7a4b00;--miss-soft:#fff0c4;
+--mesh:radial-gradient(60% 40% at 35% 8%,#ffdf9e 0,rgba(255,223,158,0) 70%),radial-gradient(55% 35% at 22% 40%,#f9b6c6 0,rgba(249,182,198,0) 70%),radial-gradient(55% 30% at 35% 62%,#d3cdef 0,rgba(211,205,239,0) 70%),radial-gradient(60% 35% at 72% 82%,#a9effa 0,rgba(169,239,250,0) 70%),linear-gradient(#fffaf6,#f4fcff);
+--display:"Galmuri11","Jua","Apple SD Gothic Neo",sans-serif;--pixel:"Galmuri11","Galmuri9","DotGothic16",ui-monospace,monospace;
+--sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+--r:3px;--bw:1px;--bevel:inset -1px -1px 0 var(--dk),inset 1px 1px 0 var(--hi),inset -2px -2px 0 var(--lo),inset 2px 2px 0 var(--surface2);--sunk:inset 1px 1px 0 var(--lo),inset -1px -1px 0 var(--hi),inset 2px 2px 0 var(--dk);--drop:4px 6px 18px rgba(80,60,120,.18);--sh:var(--bevel),var(--drop)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(var(--grid) 1.5px,transparent 1.5px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1.5px,transparent 1.5px) 0 0/44px 44px,var(--mesh)}
+body::after{content:"";position:fixed;inset:-50%;z-index:9999;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .4 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.3;mix-blend-mode:multiply}
+
+::selection{background:var(--hot);color:var(--bar-ink)}
+html{color-scheme:light only;scrollbar-color:var(--lilac) var(--bg);accent-color:var(--hot);caret-color:var(--hot)}
+h1,h2,h3,.btn,footer .start{font-weight:800!important;font-synthesis:none}
+</style>
+</head>
+<body id="top">
+<header style="position:relative">
+  <div style="max-width:1080px;margin:0 auto;padding:16px 16px 20px">
+    <div class="osbar" style="display:flex;align-items:center;gap:10px;padding:5px 10px;background:var(--surface);box-shadow:var(--bevel),var(--drop);;font-family:var(--pixel);font-size:13px;color:var(--ink)"><svg viewBox="0 0 9 8" width="14" height="12" aria-hidden="true" shape-rendering="crispEdges" style=""><path d="M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z" fill="var(--dk)"/><path d="M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1z" fill="var(--hot)"/><path d="M2 2h1v1H2z" fill="#fff"/></svg><b style="flex:1">MY CLOSET OS</b><span id="topclock">AUTUMN</span></div>
+    <div class="hero-grid" style="display:grid;gap:18px;margin-top:18px">
+      <div class="win" style="background:var(--surface);box-shadow:var(--bevel),var(--drop);padding:3px">
+        <div class="tb" style="display:flex;align-items:center;gap:8px;padding:3px 4px 3px 8px;background:linear-gradient(90deg,var(--blue),var(--blue2));color:var(--bar-ink);font-family:var(--pixel);font-size:13px;font-weight:700"><b style="flex:1">나의 가을 옷장 : [ AUTUMN : WARM ]</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+        <div class="menu" style="display:flex;gap:14px;padding:4px 6px;font-family:var(--pixel);font-size:12px;color:var(--ink)" aria-hidden="true"><span>파일</span><span>편집</span><span>보기</span><span>즐겨찾기</span><span>도움말</span></div>
+        <div style="display:flex;align-items:center;gap:6px;padding:3px 6px 6px;font-family:var(--pixel);font-size:12px;color:var(--ink)"><span>주소</span><span style="flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:var(--field);box-shadow:var(--sunk);padding:3px 8px">C:\내 옷장\가을웜_스트레이트\</span></div>
+        <div style="background:var(--field);box-shadow:var(--sunk);padding:26px 20px 22px;text-align:center">
+          <svg viewBox="0 0 9 8" width="40" height="36" aria-hidden="true" shape-rendering="crispEdges" style="display:block;margin:0 auto 12px"><path d="M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z" fill="var(--dk)"/><path d="M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1z" fill="var(--hot)"/><path d="M2 2h1v1H2z" fill="#fff"/></svg>
+          <h1 style="margin:0;font-family:var(--display);font-size:clamp(38px,9vw,74px);line-height:1.05;letter-spacing:.04em;color:var(--ink)">나의 가을 옷장</h1>
+          <p style="margin:10px 0 0;font-family:var(--pixel);font-size:14px;color:var(--ink)">[ 가을 웜 : 스트레이트 ]</p>
+          <p style="margin:6px 0 0;font-family:var(--pixel);font-size:12px;color:var(--hot);letter-spacing:.3em" aria-hidden="true">• • • • • • •</p>
+          <p style="margin:16px auto 0;max-width:540px;font-size:15px;line-height:1.7;color:var(--ink)">상황을 고르면 가을 웜톤·스트레이트 체형에 맞는 코디 공식과 어울리는 악세사리를 보여 주고, 내 옷장에서 바로 대신 입을 수 있는 옷을 찾아 줘요. 레퍼런스 사진은 사진 칸을 누르면 새 창으로 열려요.</p>
+        </div>
+        <div style="display:flex;gap:3px;margin-top:3px;font-family:var(--pixel);font-size:11.5px;color:var(--ink)"><span style="flex:1;box-shadow:var(--sunk);padding:2px 8px">코디 7개</span><span style="flex:1;box-shadow:var(--sunk);padding:2px 8px">MY CLOSET OS</span></div>
+      </div>
+      <div style="display:grid;gap:18px;align-content:start">
+        <div class="win" style="background:var(--surface);box-shadow:var(--bevel),var(--drop);padding:3px">
+          <div class="tb" style="display:flex;align-items:center;gap:8px;padding:3px 4px 3px 8px;background:linear-gradient(90deg,var(--blue),var(--blue2));color:var(--bar-ink);font-family:var(--pixel);font-size:13px;font-weight:700"><b style="flex:1">System Status</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+          <div style="padding:12px 12px 10px;font-family:var(--pixel);font-size:12.5px;line-height:1.9;color:var(--ink)">&gt; 퍼스널 컬러 : 가을 웜<br>&gt; 체형 : 스트레이트<br>&gt; 옷장 : <span id="statCount">확인 중</span>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:8px"><span class="prog" style="flex:1;height:18px;box-shadow:var(--sunk);padding:3px;background:var(--field)"><span style="display:block;height:100%;background:repeating-linear-gradient(90deg,var(--hot) 0 9px,transparent 9px 11px)"></span></span>100%</div>
+          </div>
+        </div>
+        <div class="win" style="background:var(--surface);box-shadow:var(--bevel),var(--drop);padding:3px">
+          <div class="tb" style="display:flex;align-items:center;gap:8px;padding:3px 4px 3px 8px;background:linear-gradient(90deg,var(--pink),var(--pink2));color:var(--bar-ink);font-family:var(--pixel);font-size:13px;font-weight:700"><b style="flex:1">Reminder</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;padding:14px 12px 12px;font-size:14px;color:var(--ink)"><svg viewBox="0 0 9 8" width="30" height="27" aria-hidden="true" shape-rendering="crispEdges" style="flex:none;margin-top:2px"><path d="M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z" fill="var(--dk)"/><path d="M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1z" fill="var(--hot)"/><path d="M2 2h1v1H2z" fill="#fff"/></svg><div>오늘 뭐 입을지 같이 골라 볼까요?<div style="display:flex;gap:8px;margin-top:12px"><a class="os-btn" href="#looks">코디 보기</a><a class="os-btn" href="#closet">옷장 열기</a></div></div></div>
+        </div>
+      </div>
+    </div>
+    <nav class="desk" aria-label="바로가기" style="margin-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:520px">
+      <a href="#looks"><span class="di-ic" style="background:var(--pink2)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></span><span class="di-l">상황별 코디</span></a>
+      <a href="#closet"><span class="di-ic" style="background:var(--yellow2)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6a2 2 0 1 1 2-2c0 1.1-2 1.5-2 3"/><path d="M12 7 2.6 14.1A1.5 1.5 0 0 0 3.5 17h17a1.5 1.5 0 0 0 .9-2.9z"/></svg></span><span class="di-l">내 옷장</span></a>
+      <a href="#refs"><span class="di-ic" style="background:var(--mint2)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></span><span class="di-l">저장한 사진</span></a>
+      <a href="#guide"><span class="di-ic" style="background:var(--lilac2)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1.3"/><circle cx="17.5" cy="10.5" r="1.3"/><circle cx="8.5" cy="7.5" r="1.3"/><circle cx="6.5" cy="12.5" r="1.3"/><path d="M12 2a10 10 0 0 0 0 20 1.7 1.7 0 0 0 1.7-1.7c0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1a1.7 1.7 0 0 1 1.7-1.7h2a5.6 5.6 0 0 0 5.4-5.6C22 6 17.5 2 12 2z"/></svg></span><span class="di-l">컬러 가이드</span></a>
+    </nav>
+  </div>
+</header>
+
+<style>
+@keyframes tick{to{transform:translateX(-50%)}}
+.ticker-in{animation:tick 28s linear infinite}
+@media (min-width:760px){.hero-in{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;padding:36px 32px 34px!important}.hero-in .pop{transform:rotate(2deg)}}
+.desk a span{transition:transform .15s,box-shadow .15s}
+.desk a:hover span,.desk a:focus-visible span{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ol)!important}
+.sec{padding:36px 0}
+.sec-h{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.sec h2{display:inline-flex;align-items:center;gap:10px;margin:0;font-family:var(--display);font-weight:400;font-size:clamp(26px,5vw,36px);line-height:1.1;padding:8px 18px 8px 12px;background:var(--surface);border:var(--bw) solid var(--ol);border-radius:12px;box-shadow:5px 5px 0 var(--ol);transform:rotate(-1.5deg)}
+.sec h2::before{content:"";width:26px;height:20px;border:2.5px solid var(--ol);border-radius:3px 3px 4px 4px;background:var(--yellow);box-shadow:inset 0 5px 0 -2px var(--ol)}
+.sec .lead{margin:16px 0 20px;max-width:680px;font-size:14.5px;color:var(--ink);background:var(--surface);display:inline-block;padding:8px 12px;border:2px solid var(--ol);border-radius:10px}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:4px 8px 10px 2px;margin-bottom:22px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:84px;height:84px;font-family:var(--pixel);font-size:12px;border-radius:12px;border:var(--bw) solid var(--ol);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:4px 4px 0 var(--ol);transition:transform .12s,box-shadow .12s,background .12s}
+.tabs button svg{width:26px;height:26px}
+.tabs button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ol)}
+.tabs button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ol)}
+.tabs button[aria-pressed="true"]{background:var(--hot);color:var(--bar-ink)}
+.tabs button:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px dashed var(--hot);outline-offset:3px}
+.looks{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.look{background:var(--surface);border:var(--bw) solid var(--ol);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column}
+.look[hidden]{display:none}
+.tb{display:flex;align-items:center;gap:10px;padding:7px 12px;border-bottom:var(--bw) solid var(--ol);background:var(--pink);color:var(--bar-ink);font-family:var(--pixel);font-size:12.5px}
+.tb b{flex:1;font-weight:400;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb .x{font-size:15px;line-height:1}
+.dots{display:flex;gap:5px}.dots i{width:11px;height:11px;border-radius:50%;background:var(--ol)}
+.look[data-occ="work"] .tb{background:var(--peach)}
+.look[data-occ="date"] .tb{background:var(--hot)}
+.look[data-occ="weekend"] .tb{background:var(--sky)}
+.look[data-occ="formal"] .tb{background:var(--lilac)}
+.look[data-occ="travel"] .tb{background:var(--yellow)}
+.look[data-occ="home"] .tb{background:var(--mint)}
+.wb{padding:18px;display:flex;flex-direction:column;gap:16px;flex:1}
+.look .tag{display:inline-block;font-family:var(--pixel);font-size:11.5px;padding:2px 9px;border:2px solid var(--ol);border-radius:999px;background:var(--yellow);color:var(--bar-ink)}
+.look h3{margin:8px 0 0;font-family:var(--display);font-weight:400;font-size:24px;line-height:1.2}
+.palette{display:flex;gap:6px}
+.palette i{width:30px;height:30px;border-radius:8px;border:2.5px solid var(--ol);box-shadow:2px 2px 0 var(--ol)}
+.look h4{margin:0 0 8px;font-family:var(--pixel);font-size:12px;font-weight:400;color:var(--muted);letter-spacing:.02em}
+.look h4::before{content:"▸ "}
+.pieces,.acc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pieces li{font-size:15px}
+.pieces li .cat{display:inline-block;min-width:48px;margin-right:4px;font-family:var(--pixel);font-size:11px;color:var(--muted)}
+.match{display:block;margin:4px 0 0 52px;font-size:12px;line-height:1.45;padding:3px 9px;border-radius:8px;border:2px solid var(--ol);width:fit-content;max-width:calc(100% - 52px)}
+.match.ok{background:var(--ok-soft);color:var(--ok)}
+.match.miss{background:var(--miss-soft);color:var(--miss)}
+.acc li{font-size:14px;padding-left:20px;position:relative}
+.acc li::before{content:"✦";position:absolute;left:0;top:0;color:var(--hot);font-size:13px;-webkit-text-stroke:.6px var(--ol)}
+.why{margin:0;font-size:13.5px;padding:12px 14px;background:var(--surface2);border:2px dashed var(--ol);border-radius:12px;position:relative}
+.why::before{content:"♪";position:absolute;right:10px;top:-14px;width:26px;height:26px;display:grid;place-items:center;font-size:14px;background:var(--mint);border:2px solid var(--ol);border-radius:50% 50% 50% 4px;color:var(--bar-ink)}
+.refbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.refbtns a{font-family:var(--pixel);font-size:12px;padding:9px 13px;border-radius:9px;text-decoration:none;border:2.5px solid var(--ol);background:var(--surface);color:var(--ink);box-shadow:3px 3px 0 var(--ol);transition:transform .12s,box-shadow .12s}
+.refbtns a:first-child{background:var(--hot);color:var(--bar-ink)}
+.refbtns a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ol)}
+.pins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:4px 2px 2px}
+.pins figure{margin:0;display:flex;flex-direction:column;gap:6px;min-width:0;position:relative}
+.pins figure:nth-child(1){transform:rotate(-2.5deg)}.pins figure:nth-child(2){transform:rotate(1.5deg)}.pins figure:nth-child(3){transform:rotate(-1deg)}
+.pins a{display:block;position:relative;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--surface2);border:5px solid #fff;outline:2.5px solid var(--ol);box-shadow:4px 4px 0 var(--ol);transition:transform .15s}
+.pins a:hover{transform:scale(1.04) rotate(1deg)}
+.pins img{width:100%;height:100%;object-fit:cover;display:block}
+.pins figure::after{content:"PIN ↗";position:absolute;left:50%;top:-6px;transform:translateX(-50%) rotate(-3deg);font-family:var(--pixel);font-size:9.5px;letter-spacing:.06em;padding:2px 7px;background:var(--ol);color:#fff;border-radius:3px;pointer-events:none;white-space:nowrap}
+.pins figcaption{font-size:11px;color:var(--muted);line-height:1.35;text-align:center}
+.pins a.broken{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;text-align:center;font-family:var(--pixel);font-size:11px;color:var(--bar-ink);text-decoration:none;padding:6px;background:repeating-linear-gradient(45deg,var(--pink) 0 8px,var(--lilac) 8px 16px)}
+.pins a.broken::before{content:"";width:30px;height:24px;border:2.5px solid var(--ol);border-radius:4px;background:var(--surface) radial-gradient(circle at 35% 40%,var(--yellow) 0 3px,transparent 4px);box-shadow:2px 2px 0 var(--ol)}
+.pins a.broken::after{content:"사진 열기";padding:2px 6px;background:var(--surface);border:2px solid var(--ol);border-radius:6px}
+.pins a.broken img{display:none}
+.refgrid .open{display:flex;align-items:center;justify-content:center;aspect-ratio:3/4;font-family:var(--pixel);font-size:12px;color:var(--bar-ink);text-decoration:none;background:repeating-linear-gradient(45deg,var(--pink) 0 8px,var(--lilac) 8px 16px)}
+.mine{background:var(--surface2);border:2.5px solid var(--ol);border-radius:12px;padding:0 0 12px;overflow:hidden}
+.mine h4{margin:0 0 10px;padding:5px 10px;background:var(--mint);border-bottom:2.5px solid var(--ol);color:var(--bar-ink)}
+.mine h4::before{content:"♥ "}
+.mine .acc{padding:0 12px}
+.mine .acc li{font-size:13.5px}
+@media (prefers-reduced-motion:reduce){.ticker-in{animation:none}*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+<section id="looks" class="sec"><div class="wrap">
+  <h2>상황별 코디</h2>
+  <p class="lead">각 아이템 아래에 내 옷장에서 대신 입을 수 있는 옷이 표시돼요. 옷장에 옷을 등록하면 바로 바뀌어요.</p>
+  <div class="tabs" role="toolbar" aria-label="상황 고르기">
+    <button type="button" data-f="all" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>전체</button>
+    <button type="button" data-f="work" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>출근</button>
+    <button type="button" data-f="date" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg>데이트</button>
+    <button type="button" data-f="weekend" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg>주말</button>
+    <button type="button" data-f="formal" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 15.5A2 2 0 0 0 8.5 14.1L2.4 12.5a.5.5 0 0 1 0-1l6.1-1.6A2 2 0 0 0 9.9 8.5l1.6-6.1a.5.5 0 0 1 1 0l1.6 6.1a2 2 0 0 0 1.4 1.4l6.1 1.6a.5.5 0 0 1 0 1l-6.1 1.6a2 2 0 0 0-1.4 1.4l-1.6 6.1a.5.5 0 0 1-1 0z"/></svg>하객·모임</button>
+    <button type="button" data-f="travel" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>여행</button>
+    <button type="button" data-f="home" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>집앞·운동</button>
+  </div>
+  <div class="looktools"><button type="button" class="btn ghost" id="refreshAll"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>보이는 코디 모두 새로고침</button><span>코디마다 <b>다른 코디</b> 버튼을 누르면 새 조합이 나와요.</span></div>
+  <div class="looks">
+
+    <article class="look" data-occ="work">
+      <div class="tb"><b>LOOK_01.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">출근</div><h3>카멜 재킷 오피스룩</h3></div>
+      <div class="palette"><i style="background:#c19a6b"></i><i style="background:#f3ead8"></i><i style="background:#6b4a2f"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EC%B9%B4%EB%A9%9C%20%EC%9E%AC%ED%82%B7%20%EC%B6%9C%EA%B7%BC%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>카멜 재킷 출근룩</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="아우터" data-colors="camel,beige,brown"><span class="cat">아우터</span>카멜 테일러드 재킷</li>
+        <li data-cat="상의" data-colors="ivory,beige,cream"><span class="cat">상의</span>아이보리 V넥 니트</li>
+        <li data-cat="하의" data-colors="brown,camel,khaki"><span class="cat">하의</span>브라운 스트레이트 슬랙스</li>
+        <li data-cat="신발" data-colors="brown,camel"><span class="cat">신발</span>브라운 가죽 로퍼</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>가는 골드 체인 목걸이 (V넥 라인에 딱 맞는 길이)</li>
+        <li>작은 골드 스터드 귀걸이</li>
+        <li>브라운 가죽 스트랩 시계</li>
+        <li>각 잡힌 카멜 토트백</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">스트레이트 체형은 어깨선이 맞는 재킷과 곧게 떨어지는 바지가 가장 깔끔해요. 흰색 대신 아이보리를 얼굴 가까이에 두면 혈색이 살아나요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EC%B9%B4%EB%A9%9C%20%EC%9E%AC%ED%82%B7%20%EC%B6%9C%EA%B7%BC%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EC%B9%B4%EB%A9%9C%20%EC%9E%AC%ED%82%B7%20%EC%B6%9C%EA%B7%BC%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="work">
+      <div class="tb"><b>LOOK_02.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">출근</div><h3>올리브 니트 셔츠 레이어드</h3></div>
+      <div class="palette"><i style="background:#6b6b3a"></i><i style="background:#f3ead8"></i><i style="background:#d8c3a0"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EB%8B%88%ED%8A%B8%20%EC%85%94%EC%B8%A0%20%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%20%EC%8A%AC%EB%9E%99%EC%8A%A4%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>올리브 니트 셔츠 레이어드 슬랙스</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="상의" data-colors="ivory,cream,beige"><span class="cat">상의</span>크림 코튼 셔츠</li>
+        <li data-cat="상의" data-colors="olive,khaki,brown,green"><span class="cat">상의</span>올리브 크루넥 니트 (셔츠 위에 레이어드)</li>
+        <li data-cat="하의" data-colors="camel,beige,ivory"><span class="cat">하의</span>카멜 베이지 스트레이트 슬랙스</li>
+        <li data-cat="신발" data-colors="brown,camel,burgundy"><span class="cat">신발</span>브라운 미들힐 펌프스</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>골드 볼드 링 하나</li>
+        <li>토토이즈쉘 헤어집게</li>
+        <li>브라운 숄더백</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">일자로 떨어지는 슬랙스는 스트레이트 체형의 탄탄한 하체 라인을 곧고 길게 보여 줘요. 셔츠 깃이 목선을 정리해 줘요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EB%8B%88%ED%8A%B8%20%EC%85%94%EC%B8%A0%20%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%20%EC%8A%AC%EB%9E%99%EC%8A%A4%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EB%8B%88%ED%8A%B8%20%EC%85%94%EC%B8%A0%20%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%20%EC%8A%AC%EB%9E%99%EC%8A%A4%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="date">
+      <div class="tb"><b>LOOK_03.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">데이트</div><h3>버건디 니트와 카멜 코트</h3></div>
+      <div class="palette"><i style="background:#7a2e2e"></i><i style="background:#c19a6b"></i><i style="background:#5a3a22"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EB%B2%84%EA%B1%B4%EB%94%94%20%EB%8B%88%ED%8A%B8%20%EC%B9%B4%EB%A9%9C%20%EC%BD%94%ED%8A%B8%20%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>버건디 니트 카멜 코트 데이트룩</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="상의" data-colors="burgundy,red,terracotta"><span class="cat">상의</span>버건디 V넥 니트</li>
+        <li data-cat="하의" data-colors="brown,camel"><span class="cat">하의</span>다크 브라운 스트레이트 슬랙스</li>
+        <li data-cat="아우터" data-colors="camel,beige"><span class="cat">아우터</span>카멜 롱 코트</li>
+        <li data-cat="신발" data-colors="brown,camel"><span class="cat">신발</span>브라운 앵클 부츠</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>골드 후프 귀걸이 (중간 크기)</li>
+        <li>아이보리 톤 진주 귀걸이도 잘 어울려요</li>
+        <li>코냑 브라운 미니 숄더백</li>
+        <li>얇은 골드 팔찌</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">몸에 붙지도 넓지도 않은 정사이즈 니트와 일자 슬랙스가 스트레이트 체형에 제일 예뻐요. 버건디는 가을 웜톤의 깊은 색이라 얼굴이 또렷해 보여요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EB%B2%84%EA%B1%B4%EB%94%94%20%EB%8B%88%ED%8A%B8%20%EC%B9%B4%EB%A9%9C%20%EC%BD%94%ED%8A%B8%20%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EB%B2%84%EA%B1%B4%EB%94%94%20%EB%8B%88%ED%8A%B8%20%EC%B9%B4%EB%A9%9C%20%EC%BD%94%ED%8A%B8%20%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="weekend">
+      <div class="tb"><b>LOOK_04.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">주말</div><h3>셔츠와 스트레이트 데님</h3></div>
+      <div class="palette"><i style="background:#f3ead8"></i><i style="background:#4a6a8a"></i><i style="background:#7c7a4a"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EC%85%94%EC%B8%A0%20%EB%8D%B0%EB%8B%98%20%EC%A3%BC%EB%A7%90%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>셔츠 데님 주말룩</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="상의" data-colors="ivory,cream,beige"><span class="cat">상의</span>크림 옥스퍼드 셔츠</li>
+        <li data-cat="하의" data-colors="denim"><span class="cat">하의</span>중청 스트레이트 데님</li>
+        <li data-cat="아우터" data-colors="khaki,olive,camel"><span class="cat">아우터</span>카키 필드 재킷</li>
+        <li data-cat="신발" data-colors="brown,ivory,camel"><span class="cat">신발</span>브라운 스웨이드 스니커즈</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>토토이즈쉘 선글라스</li>
+        <li>캔버스에 가죽 손잡이가 달린 토트백</li>
+        <li>골드 시그넷 링</li>
+        <li>브라운 가죽 벨트</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">셔츠는 소매를 두 번 접고 앞쪽만 살짝 넣어 입으면 허리 위치가 잡혀요. 너무 큰 오버핏보다 정사이즈가 스트레이트 체형에 맞아요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EC%85%94%EC%B8%A0%20%EB%8D%B0%EB%8B%98%20%EC%A3%BC%EB%A7%90%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EC%85%94%EC%B8%A0%20%EB%8D%B0%EB%8B%98%20%EC%A3%BC%EB%A7%90%EB%A3%A9%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="formal">
+      <div class="tb"><b>LOOK_05.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">하객·모임</div><h3>카멜 셋업과 크림 블라우스</h3></div>
+      <div class="palette"><i style="background:#b88a57"></i><i style="background:#f3ead8"></i><i style="background:#c9a227"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EC%B9%B4%EB%A9%9C%20%EC%85%8B%EC%97%85%20%ED%95%98%EA%B0%9D%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>카멜 셋업 하객룩 가을웜</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="아우터" data-colors="camel,beige,olive"><span class="cat">아우터</span>카멜 싱글 재킷 (셋업)</li>
+        <li data-cat="상의" data-colors="ivory,cream"><span class="cat">상의</span>크림 실크 블라우스</li>
+        <li data-cat="하의" data-colors="camel,beige,brown"><span class="cat">하의</span>카멜 스트레이트 팬츠 (셋업)</li>
+        <li data-cat="신발" data-colors="brown,camel,beige"><span class="cat">신발</span>누드 브라운 펌프스</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>골드 드롭 귀걸이</li>
+        <li>머스타드 계열 실크 스카프 (가방에 묶어도 좋아요)</li>
+        <li>각진 브라운 미니 백</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">같은 색 셋업은 몸을 길고 곧게 보여 줘서 스트레이트 체형의 장점을 살려요. 결혼식 하객이라면 흰색에 가까운 셋업은 피하는 게 좋아요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EC%B9%B4%EB%A9%9C%20%EC%85%8B%EC%97%85%20%ED%95%98%EA%B0%9D%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EC%B9%B4%EB%A9%9C%20%EC%85%8B%EC%97%85%20%ED%95%98%EA%B0%9D%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="travel">
+      <div class="tb"><b>LOOK_06.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">여행</div><h3>트렌치와 치노 팬츠</h3></div>
+      <div class="palette"><i style="background:#cdb48a"></i><i style="background:#6b4a2f"></i><i style="background:#8a8455"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%ED%8A%B8%EB%A0%8C%EC%B9%98%EC%BD%94%ED%8A%B8%20%EC%B9%98%EB%85%B8%ED%8C%AC%EC%B8%A0%20%EC%97%AC%ED%96%89%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>트렌치코트 치노팬츠 여행룩 가을웜</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="아우터" data-colors="beige,camel,khaki"><span class="cat">아우터</span>베이지 트렌치 코트</li>
+        <li data-cat="상의" data-colors="brown,camel,mustard"><span class="cat">상의</span>브라운 립 니트</li>
+        <li data-cat="하의" data-colors="khaki,olive,beige"><span class="cat">하의</span>카키 스트레이트 치노</li>
+        <li data-cat="신발" data-colors="ivory,brown,beige"><span class="cat">신발</span>아이보리 가죽 스니커즈</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>카멜 가죽 크로스백</li>
+        <li>작은 골드 후프 귀걸이</li>
+        <li>카멜 버킷햇이나 볼캡</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">오래 걸어도 편하면서 사진에 정돈돼 보이는 조합이에요. 트렌치는 벨트를 뒤로 묶어 허리선만 살짝 잡아 주세요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%ED%8A%B8%EB%A0%8C%EC%B9%98%EC%BD%94%ED%8A%B8%20%EC%B9%98%EB%85%B8%ED%8C%AC%EC%B8%A0%20%EC%97%AC%ED%96%89%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%ED%8A%B8%EB%A0%8C%EC%B9%98%EC%BD%94%ED%8A%B8%20%EC%B9%98%EB%85%B8%ED%8C%AC%EC%B8%A0%20%EC%97%AC%ED%96%89%EB%A3%A9%20%EA%B0%80%EC%9D%84%EC%9B%9C%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+    <article class="look" data-occ="home">
+      <div class="tb"><b>LOOK_07.jpg</b><span class="ctrls"><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M1 6h5v1H1z" fill="currentColor"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8"><path d="M0 0h8v8H0zM1 2v5h6V2z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="cb" aria-hidden="true"><svg viewBox="0 0 8 8" width="8" height="8" shape-rendering="crispEdges"><path d="M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z" fill="currentColor"/></svg></span></span></div>
+      <div class="wb">
+      <div><div class="tag">집앞·운동</div><h3>오트밀 스웻 세트</h3></div>
+      <div class="palette"><i style="background:#e2d3b8"></i><i style="background:#6b6b3a"></i><i style="background:#5a3a22"></i></div>
+      <div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query=%EC%98%A4%ED%8A%B8%EB%B0%80%20%EB%A7%A8%ED%88%AC%EB%A7%A8%20%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EC%8A%A4%EC%9B%BB%ED%8C%AC%EC%B8%A0%20%EC%BD%94%EB%94%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>오트밀 맨투맨 올리브 스웻팬츠 코디</small></span></a></div>
+      <div><h4>아이템</h4><ul class="pieces">
+        <li data-cat="상의" data-colors="beige,ivory,cream"><span class="cat">상의</span>오트밀 맨투맨</li>
+        <li data-cat="하의" data-colors="olive,khaki,brown"><span class="cat">하의</span>올리브 스트레이트 스웻팬츠</li>
+        <li data-cat="신발" data-colors="ivory,brown,beige"><span class="cat">신발</span>아이보리 운동화</li>
+      </ul></div>
+      <div><h4>어울리는 악세사리</h4><ul class="acc">
+        <li>브라운 볼캡</li>
+        <li>미니 나일론 크로스백 (카키나 브라운)</li>
+        <li>작은 골드 귀걸이 하나만</li>
+      </ul></div>
+      <div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>
+      <p class="why">회색·검정 트레이닝복 대신 오트밀과 올리브로 바꾸기만 해도 편한 옷차림이 훨씬 웜톤답게 보여요.</p>
+      <div class="refbtns"><a href="https://search.naver.com/search.naver?where=image&query=%EC%98%A4%ED%8A%B8%EB%B0%80%20%EB%A7%A8%ED%88%AC%EB%A7%A8%20%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EC%8A%A4%EC%9B%BB%ED%8C%AC%EC%B8%A0%20%EC%BD%94%EB%94%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q=%EC%98%A4%ED%8A%B8%EB%B0%80%20%EB%A7%A8%ED%88%AC%EB%A7%A8%20%EC%98%AC%EB%A6%AC%EB%B8%8C%20%EC%8A%A4%EC%9B%BB%ED%8C%AC%EC%B8%A0%20%EC%BD%94%EB%94%94%20%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%A3%A9" target="_blank" rel="noopener">핀터레스트 한국 코디</a></div>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<style>
+.closet-grid{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:820px){.closet-grid{grid-template-columns:330px minmax(0,1fr);align-items:start}}
+.panel{position:relative;background:var(--surface);border:var(--bw) solid var(--ol);border-radius:var(--r);box-shadow:var(--sh);padding:52px 18px 18px;overflow:hidden}
+.panel::before{content:attr(data-title);position:absolute;inset:0 0 auto 0;height:34px;padding:0 12px 0 62px;display:flex;align-items:center;font-family:var(--pixel);font-size:12.5px;color:var(--bar-ink);background:var(--lilac) radial-gradient(circle,var(--ol) 5px,transparent 5.5px) 12px 50%/16px 100% repeat-x;background-size:16px 100%;border-bottom:var(--bw) solid var(--ol)}
+.panel::after{content:"";position:absolute;right:12px;top:10px;width:14px;height:14px;background:var(--bar-ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M2 2h3v1h1v1h1v1h2V4h1V3h1V2h3v3h-1v1h-1v1h-1v2h1v1h1v1h1v3h-3v-1h-1v-1H9v-1H7v1H6v1H5v1H2v-3h1v-1h1V9h1V7H4V6H3V5H2z%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M2 2h3v1h1v1h1v1h2V4h1V3h1V2h3v3h-1v1h-1v1h-1v2h1v1h1v1h1v3h-3v-1h-1v-1H9v-1H7v1H6v1H5v1H2v-3h1v-1h1V9h1V7H4V6H3V5H2z%27/%3E%3C/svg%3E") center/contain no-repeat}
+.panel.p-pink::before{background-color:var(--pink)}.panel.p-mint::before{background-color:var(--mint)}.panel.p-yellow::before{background-color:var(--yellow)}.panel.p-sky::before{background-color:var(--sky)}
+.panel label{display:block;font-family:var(--pixel);font-size:12px;color:var(--muted);margin:14px 0 5px}
+.panel label:first-of-type{margin-top:0}
+.panel input,.panel select,.refform input,.refform select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:9px;border:2.5px solid var(--ol);background:var(--surface2);color:var(--ink);box-shadow:inset 2px 2px 0 rgba(58,31,143,.12)}
+.btn{font-family:var(--display);font-size:18px;padding:11px 16px;border-radius:10px;border:var(--bw) solid var(--ol);background:var(--hot);color:var(--bar-ink);cursor:pointer;width:100%;margin-top:18px;box-shadow:4px 4px 0 var(--ol);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ol)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ol)}
+.btn.ghost{background:var(--surface);color:var(--ink);font-family:var(--pixel);width:auto;margin-top:0;padding:9px 13px;font-size:12px;border-width:2.5px;box-shadow:3px 3px 0 var(--ol)}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.items li{display:flex;align-items:center;gap:10px;background:var(--surface);border:2.5px solid var(--ol);border-radius:10px;padding:9px 10px;box-shadow:3px 3px 0 var(--ol)}
+.items .sw{flex:none;width:26px;height:26px;border-radius:7px;border:2.5px solid var(--ol)}
+.items .nm{flex:1;min-width:0;font-size:14px;line-height:1.35}
+.items .nm small{display:block;margin-top:2px;font-family:var(--pixel);color:var(--muted);font-size:11px}
+.items button{font:inherit;font-family:var(--pixel);font-size:11px;background:var(--surface2);border:2px solid var(--ol);border-radius:6px;color:var(--ink);cursor:pointer;padding:3px 7px;min-height:30px}
+.items button:hover{background:var(--pink);color:var(--bar-ink)}
+.empty{font-size:14px;padding:18px;background:var(--surface);border:2.5px dashed var(--ol);border-radius:12px}
+.toolrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.nojs{font-family:var(--pixel);font-size:12px;margin:0 0 12px;padding:6px 10px;background:var(--miss-soft);color:var(--miss);border:2px solid var(--ol);border-radius:8px;display:inline-block}
+.count{font-family:var(--pixel);font-size:12px;padding:4px 10px;border:2px solid var(--ol);border-radius:999px;background:var(--mint);color:var(--bar-ink);box-shadow:2px 2px 0 var(--ol)}
+</style>
+<section id="closet" class="sec"><div class="wrap">
+  <div class="sec-h"><h2>내 옷장</h2><span class="count" id="count"></span></div>
+  <p class="lead">알려 준 소장템 31점이 미리 들어가 있어요. 가진 옷을 종류와 색으로 등록하면 위 코디에서 대체할 수 있는 옷을 자동으로 찾아 줘요. 이 브라우저에만 저장돼요.</p>
+  <p class="nojs" id="nojs">옷장 기능은 페이지를 열면 작동해요.</p>
+  <div class="closet-grid">
+    <form class="panel p-pink" id="addForm" autocomplete="off" data-title="new_item.exe">
+      <label for="iname">이름</label>
+      <input id="iname" required placeholder="예: 유니클로 카멜 재킷">
+      <label for="icat">종류</label>
+      <select id="icat">
+        <option>상의</option><option>하의</option><option>아우터</option><option>원피스</option><option>신발</option><option>가방</option><option>악세사리</option>
+      </select>
+      <label for="icolor">색</label>
+      <select id="icolor"></select>
+      <button class="btn" type="submit">옷장에 추가</button>
+    </form>
+    <div>
+      <ul class="items" id="items"></ul>
+      <div class="toolrow">
+        <button class="btn ghost" type="button" id="exportBtn">옷장 백업 복사</button>
+        <button class="btn ghost" type="button" id="importBtn">백업 붙여넣기</button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.refwin{padding-top:52px}
+.refgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:20px}
+.refgrid figure{margin:0;background:var(--surface);border:2.5px solid var(--ol);border-radius:10px;overflow:hidden;box-shadow:4px 4px 0 var(--ol)}
+.refgrid figure:nth-child(odd){transform:rotate(-1.2deg)}.refgrid figure:nth-child(even){transform:rotate(1deg)}
+.refgrid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--surface2);border-bottom:2.5px solid var(--ol)}
+.refgrid figcaption{padding:7px 9px;font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.refgrid figcaption button{font:inherit;font-family:var(--pixel);font-size:11px;background:var(--surface2);border:2px solid var(--ol);border-radius:6px;color:var(--ink);cursor:pointer;padding:3px 7px}
+.refform{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.refform{grid-template-columns:2fr 1fr 1fr auto;align-items:center}}
+.refform .btn{margin:0;width:auto}
+</style>
+<section id="refs" class="sec"><div class="wrap">
+  <h2>저장한 레퍼런스</h2>
+  <p class="lead">네이버나 핀터레스트에서 마음에 든 한국 코디 사진을 저장한 뒤 아래 버튼으로 올리면 상황별로 모아 볼 수 있어요. 이미지 주소로 넣은 사진은 이 뷰어에서는 링크로만 열려요.</p>
+  <div class="panel p-mint refwin" data-title="save_photo.exe">
+  <form class="refform" id="refForm" autocomplete="off">
+    <input id="rurl" type="url" required placeholder="이미지 주소 (https://...)">
+    <select id="rocc"><option value="work">출근</option><option value="date">데이트</option><option value="weekend">주말</option><option value="formal">하객·모임</option><option value="travel">여행</option><option value="home">집앞·운동</option></select>
+    <input id="rnote" placeholder="메모 (선택)">
+    <button class="btn" type="submit">저장</button>
+  </form>
+  <label class="btn ghost filebtn"><input type="file" id="rfile" accept="image/*" multiple>휴대폰·컴퓨터에 저장한 사진 올리기</label>
+  </div>
+  <div class="refgrid" id="refgrid"></div>
+</div></section>
+
+<style>
+.guide{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.guide .panel h3{margin:0 0 12px;font-family:var(--display);font-weight:400;font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:3px 10px 3px 3px;border-radius:999px;background:var(--surface2);border:2px solid var(--ol)}
+.chips span i{width:20px;height:20px;border-radius:50%;border:2px solid var(--ol)}
+.guide ul{margin:0;padding:0;list-style:none;font-size:14px}
+.guide li{margin:6px 0;padding-left:22px;position:relative}
+.guide li::before{content:"★";position:absolute;left:0;color:var(--yellow);-webkit-text-stroke:1px var(--ol)}
+.guide .note{margin:12px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:24px;background:var(--lilac);border-top:var(--bw) solid var(--ol);color:var(--bar-ink)}
+footer .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom));font-family:var(--pixel);font-size:12px}
+footer .start{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;background:var(--hot);border:2.5px solid var(--ol);border-radius:8px;box-shadow:2px 2px 0 var(--ol);font-family:var(--display);font-size:15px;text-decoration:none;color:var(--bar-ink)}
+footer .msg{flex:1;min-width:0}
+footer .clock{padding:4px 10px;background:var(--surface);color:var(--ink);border:2px solid var(--ol);border-radius:6px}
+</style>
+<section id="guide" class="sec"><div class="wrap">
+  <h2>컬러·체형 가이드</h2>
+  <p class="lead">새 옷을 살 때 이 두 가지만 확인해도 실패가 줄어요.</p>
+  <div class="guide">
+    <div class="panel p-pink" data-title="good_colors.txt"><h3>잘 어울리는 색</h3><div class="chips">
+      <span><i style="background:#c19a6b"></i>카멜</span><span><i style="background:#6b4a2f"></i>브라운</span><span><i style="background:#6b6b3a"></i>올리브</span><span><i style="background:#8a8455"></i>카키</span><span><i style="background:#c9a227"></i>머스타드</span><span><i style="background:#b5552f"></i>테라코타</span><span><i style="background:#7a2e2e"></i>버건디</span><span><i style="background:#f3ead8"></i>아이보리</span>
+    </div></div>
+    <div class="panel p-yellow" data-title="avoid_colors.txt"><h3>얼굴 가까이에서 피할 색</h3><div class="chips">
+      <span><i style="background:#fff"></i>쨍한 흰색</span><span><i style="background:#111"></i>새까만 검정</span><span><i style="background:#9aa3ad"></i>차가운 회색</span><span><i style="background:#e58fb5"></i>쿨 핑크</span><span><i style="background:#c0c6cc"></i>실버</span>
+    </div><p class="note">검정은 하의나 가방처럼 얼굴에서 먼 곳에 두면 괜찮아요.</p></div>
+    <div class="panel p-mint" data-title="body_tips.txt"><h3>스트레이트 체형 포인트</h3><ul>
+      <li>어깨와 허리선이 맞는 정사이즈, 각이 있는 소재</li>
+      <li>V넥·U넥·셔츠 깃처럼 목선이 트인 상의</li>
+      <li>일자로 떨어지는 스트레이트 슬랙스, 발목이 살짝 보이는 길이</li>
+      <li>러플·큰 프릴·과한 오버핏은 피하기</li>
+    </ul></div>
+    <div class="panel p-sky" data-title="accessory_rules.txt"><h3>악세사리 원칙</h3><ul>
+      <li>금속은 실버보다 골드, 무광이나 브러시드 골드</li>
+      <li>장식이 많은 것보다 형태가 단순하고 존재감 있는 하나</li>
+      <li>가방·벨트·시계는 코냑, 카멜, 다크 브라운 가죽</li>
+      <li>진주는 흰 진주보다 아이보리·샴페인 톤</li>
+    </ul></div>
+  </div>
+</div></section>
+<style>
+/* MY CLOSET OS skin */
+.hero-grid{grid-template-columns:minmax(0,1fr)}
+@media (min-width:820px){.hero-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+.ctrls{display:flex;gap:2px}
+.cb{display:grid;place-items:center;width:18px;height:16px;background:var(--surface);color:var(--ink);box-shadow:var(--bevel)}
+.os-btn{display:inline-block;min-width:84px;text-align:center;padding:6px 12px;font-family:var(--pixel);font-size:12.5px;color:var(--ink);text-decoration:none;background:var(--surface);box-shadow:var(--bevel)}
+.os-btn:active{box-shadow:var(--sunk)}
+.desk a{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:var(--ink);font-family:var(--pixel);font-size:12px;text-align:center}
+.desk .di-ic{display:grid;place-items:center;width:52px;height:52px;box-shadow:var(--bevel),2px 3px 8px rgba(80,60,120,.16);transition:transform .15s}
+.desk .di-l{padding:1px 5px}
+.desk a:hover .di-ic,.desk a:focus-visible .di-ic{transform:translateY(-2px)}
+.desk a:hover .di-l,.desk a:focus-visible .di-l{background:var(--sel);color:#fff;outline:1px dotted #fff}
+.sec{padding:28px 0}
+.sec h2{transform:none;display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:clamp(22px,4.4vw,30px);padding:6px 14px 6px 10px;border:0;border-radius:0;background:var(--surface);box-shadow:var(--sh);color:var(--ink)}
+.sec h2::before{width:22px;height:17px;border:1px solid var(--dk);border-radius:2px 2px 3px 3px;background:var(--yellow2);box-shadow:inset 0 4px 0 -2px var(--yellow)}
+.sec .lead{border:0;border-radius:0;background:var(--field);box-shadow:var(--sunk);font-size:14px;padding:8px 12px}
+.tabs{gap:6px;padding:4px 6px 10px 2px}
+.tabs button{width:80px;height:80px;border:0;border-radius:0;background:var(--surface);box-shadow:var(--bevel);font-size:11.5px;color:var(--ink)}
+.tabs button:hover{transform:none;box-shadow:var(--bevel);background:var(--surface2)}
+.tabs button:active{transform:none;box-shadow:var(--sunk)}
+.tabs button[aria-pressed="true"]{background:var(--pink2);color:var(--ink);box-shadow:var(--sunk)}
+.look{border:0;border-radius:0;box-shadow:var(--sh);padding:3px;background:var(--surface)}
+.tb{border:0;padding:3px 4px 3px 8px;font-weight:700;font-size:12.5px;color:var(--bar-ink);background:linear-gradient(90deg,var(--blue),var(--blue2))}
+.look[data-occ="work"] .tb{background:linear-gradient(90deg,var(--peach),var(--peach2))}
+.look[data-occ="date"] .tb{background:linear-gradient(90deg,var(--pink),var(--pink2))}
+.look[data-occ="weekend"] .tb{background:linear-gradient(90deg,var(--blue),var(--blue2))}
+.look[data-occ="formal"] .tb{background:linear-gradient(90deg,var(--lilac),var(--lilac2))}
+.look[data-occ="travel"] .tb{background:linear-gradient(90deg,var(--yellow),var(--yellow2))}
+.look[data-occ="home"] .tb{background:linear-gradient(90deg,var(--mint),var(--mint2))}
+.tb b{text-shadow:1px 1px 0 rgba(40,30,60,.35)}
+.wb{margin-top:3px;background:var(--field);box-shadow:var(--sunk);padding:16px}
+.look::after{content:"가을 웜 · 스트레이트";display:block;margin-top:3px;padding:2px 8px;font-family:var(--pixel);font-size:11px;color:var(--muted);box-shadow:var(--sunk)}
+.look .tag{border:1px solid var(--dk);border-radius:0;background:var(--pink2);color:var(--ink)}
+.look h3{font-family:var(--display);font-size:21px;letter-spacing:.01em}
+.palette i{border-radius:0;border:1px solid var(--dk);box-shadow:inset 1px 1px 0 rgba(255,255,255,.5)}
+.pins figure{transform:none!important}
+.pins a{border:4px solid var(--field);outline:0;border-radius:0;box-shadow:0 0 0 1px var(--dk),3px 4px 10px rgba(80,60,120,.18)}
+.pins a:hover{transform:translateY(-2px)}
+.pins figure::after{content:".JPG";top:auto;bottom:auto;left:6px;top:6px;transform:none;background:var(--sel);font-size:9px;border-radius:0}
+.pins a.broken{background:var(--surface2)}
+.pins a.broken::before{border:1px solid var(--dk);border-radius:0;box-shadow:none;background:var(--pink2) radial-gradient(circle at 35% 40%,var(--yellow) 0 3px,transparent 4px)}
+.pins a.broken::after{border:0;border-radius:0;background:var(--surface);box-shadow:var(--bevel);color:var(--ink);padding:3px 8px}
+.refgrid .open{background:var(--surface2);color:var(--ink)}
+.match{border:1px solid currentColor;border-radius:0}
+.acc li::before{content:"";top:.55em;width:7px;height:7px;background:var(--hot);border:1px solid var(--dk);-webkit-text-stroke:0}
+.mine{border:0;border-radius:0;background:var(--surface);box-shadow:var(--bevel);padding:3px 3px 10px}
+.mine h4{border:0;margin:0 0 10px;padding:3px 8px;color:#fff;background:linear-gradient(90deg,var(--pink),var(--pink2));text-shadow:1px 1px 0 rgba(40,30,60,.3)}
+.mine h4::before{content:""}
+.mine .acc{padding:0 10px}
+.why{border:0;border-radius:0;background:var(--surface2);box-shadow:var(--sunk)}
+.why::before{content:"";width:20px;height:18px;top:-9px;right:10px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 9 8%27 shape-rendering=%27crispEdges%27%3E%3Cpath d=%27M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z%27 fill=%27%234a405c%27/%3E%3Cpath d=%27M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1z%27 fill=%27%23ef7fa3%27/%3E%3C/svg%3E") center/contain no-repeat}
+.refbtns a,.btn.ghost,.items button,.refgrid figcaption button{border:0;border-radius:0;background:var(--surface);color:var(--ink);box-shadow:var(--bevel);transition:none}
+.refbtns a:first-child{background:var(--pink2);color:var(--ink)}
+.refbtns a:hover,.btn.ghost:hover{transform:none;box-shadow:var(--bevel);background:var(--surface2)}
+.refbtns a:active,.btn.ghost:active,.items button:active{box-shadow:var(--sunk)}
+.panel{border:0;border-radius:0;padding:40px 16px 16px;box-shadow:var(--sh);background:var(--surface)}
+.panel::before{inset:3px 3px auto 3px;height:24px;padding:0 70px 0 8px;font-weight:700;color:#fff;border:0;text-shadow:1px 1px 0 rgba(40,30,60,.3);background:linear-gradient(90deg,var(--blue),var(--blue2))!important}
+.panel.p-pink::before{background:linear-gradient(90deg,var(--pink),var(--pink2))!important}.panel.p-mint::before{background:linear-gradient(90deg,var(--mint),var(--mint2))!important}.panel.p-yellow::before{background:linear-gradient(90deg,var(--yellow),var(--yellow2))!important}.panel.p-sky::before{background:linear-gradient(90deg,var(--lilac),var(--lilac2))!important}
+.panel::after{top:7px;right:7px;width:18px;height:16px;-webkit-mask:none;mask:none;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 8 8%27 shape-rendering=%27crispEdges%27%3E%3Cpath d=%27M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v2h1v1h1v1h1v1H6V7H5V6H3v1H2v1H0V7h1V6h1V5h1V3H2V2H1V1H0z%27 fill=%27%232d2640%27/%3E%3C/svg%3E") center/8px 8px no-repeat;box-shadow:var(--bevel)}
+.panel input,.panel select,.refform input,.refform select{border:0;border-radius:0;background:var(--field);box-shadow:var(--sunk);font-size:15px}
+.btn{border:0;border-radius:0;font-family:var(--pixel);font-size:14px;font-weight:700!important;background:var(--surface);color:var(--ink);box-shadow:var(--bevel),0 0 0 1px var(--dk)}
+.btn:hover{transform:none;box-shadow:var(--bevel),0 0 0 1px var(--dk);background:var(--surface2)}
+.btn:active{transform:none;box-shadow:var(--sunk)}
+.items li{border:0;border-radius:0;background:var(--field);box-shadow:var(--sunk)}
+.items .sw{border-radius:0;border:1px solid var(--dk)}
+.items button:hover{background:var(--pink2);color:var(--ink)}
+.count{border:0;border-radius:0;background:var(--surface);box-shadow:var(--bevel);color:var(--ink)}
+.empty{border:0;border-radius:0;background:var(--field);box-shadow:var(--sunk)}
+.nojs{border:0;border-radius:0}
+.refgrid figure{transform:none!important;border:0;border-radius:0;padding:3px;background:var(--surface);box-shadow:var(--sh)}
+.refgrid img{border:0;box-shadow:var(--sunk)}
+.chips span{border:0;border-radius:0;background:var(--field);box-shadow:var(--sunk)}
+.chips span i{border-radius:0;border:1px solid var(--dk)}
+.guide .panel h3{font-family:var(--display);font-size:17px}
+.guide li::before{content:"";top:.55em;width:7px;height:7px;background:var(--hot);border:1px solid var(--dk);-webkit-text-stroke:0}
+footer{position:sticky;bottom:0;z-index:5;margin-top:24px;border:0;background:var(--surface);box-shadow:inset 0 1px 0 var(--hi),inset 0 2px 0 var(--surface2),0 -1px 0 var(--lo);color:var(--ink)}
+footer .wrap{padding-top:4px;padding-bottom:calc(4px + env(safe-area-inset-bottom));max-width:none}
+footer .start{border:0;border-radius:0;font-family:var(--pixel);font-size:13px;font-weight:700!important;background:var(--surface);box-shadow:var(--bevel);color:var(--ink);padding:3px 10px}
+footer .msg{font-size:11.5px;color:var(--muted);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+footer .clock{border:0;border-radius:0;background:transparent;box-shadow:var(--sunk);padding:3px 10px}
+.tabs button:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:1px dotted var(--ink);outline-offset:-4px}
+.looktools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-8px 0 20px;font-size:13px;color:var(--ink)}
+.looktools .btn{display:inline-flex;align-items:center;gap:6px}
+.refbtns .rf{display:inline-flex;align-items:center;gap:6px;font:inherit;font-family:var(--pixel);font-size:12px;font-weight:700;padding:8px 12px;border:0;cursor:pointer;color:#fff;background:linear-gradient(90deg,var(--pink),var(--hot));box-shadow:var(--bevel),0 0 0 1px var(--dk);text-shadow:1px 1px 0 rgba(40,30,60,.3)}
+.refbtns .rf:active{box-shadow:var(--sunk)}
+.refbtns .rf:active svg{transform:rotate(-90deg)}
+.refbtns .rf svg{transition:transform .3s}
+.refbtns .rf:hover svg{transform:rotate(-45deg)}
+.refbtns a:first-child{background:var(--surface)}
+.refbtns .rf+a{background:var(--pink2)}
+.pin-find{display:flex;align-items:center;gap:12px;padding:12px;text-decoration:none;color:var(--ink);background:var(--surface2);box-shadow:var(--sunk)}
+.pin-find:hover{background:var(--pink2)}
+.pin-find b{display:block;font-family:var(--pixel);font-size:13px}
+.pin-find small{display:block;font-size:12px;color:var(--muted)}
+.pf-ic{flex:none;width:44px;height:54px;border:3px solid var(--field);box-shadow:0 0 0 1px var(--dk),2px 3px 6px rgba(80,60,120,.2);background:var(--pink2) radial-gradient(circle at 35% 35%,var(--yellow) 0 4px,transparent 5px);position:relative}
+.pf-ic::after{content:"";position:absolute;left:4px;right:4px;bottom:6px;height:14px;background:var(--lilac);clip-path:polygon(0 100%,35% 20%,60% 70%,80% 40%,100% 100%)}
+@keyframes reload{0%{opacity:.35;transform:translateY(4px)}100%{opacity:1;transform:none}}
+.look.reload .wb{animation:reload .35s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.look.reload .wb{animation:none}}
+.myphotos{margin-top:10px}
+.mp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mp-grid figure{margin:0;position:relative;aspect-ratio:3/4;border:4px solid var(--field);box-shadow:0 0 0 1px var(--dk),3px 4px 10px rgba(80,60,120,.18)}
+.mp-grid img{width:100%;height:100%;object-fit:cover;display:block}
+.mp-del{position:absolute;top:-8px;right:-8px;width:24px;height:24px;display:grid;place-items:center;font:inherit;font-size:11px;line-height:1;border:0;cursor:pointer;color:var(--ink);background:var(--surface);box-shadow:var(--bevel)}
+.mp-add{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;aspect-ratio:3/4;cursor:pointer;font-family:var(--pixel);font-size:11.5px;color:var(--ink);background:var(--surface2);box-shadow:var(--sunk);text-align:center;padding:6px}
+.mp-add:hover{background:var(--pink2)}
+.mp-add input,.filebtn input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.mp-add:focus-within,.filebtn:focus-within{outline:1px dotted var(--ink);outline-offset:-4px}
+.mp-plus{width:22px;height:22px;position:relative}
+.mp-plus::before,.mp-plus::after{content:"";position:absolute;background:var(--hot);box-shadow:0 0 0 1px var(--dk)}
+.mp-plus::before{left:9px;top:0;width:4px;height:22px}.mp-plus::after{top:9px;left:0;height:4px;width:22px}
+.mp-hint{margin:6px 0 0;font-size:12px;color:var(--muted)}
+.filebtn{position:relative;display:inline-flex;margin-top:12px;cursor:pointer}
+</style>
+<footer><div class="wrap"><a class="start" href="#top"><svg viewBox="0 0 9 8" width="14" height="12" aria-hidden="true" shape-rendering="crispEdges" style=""><path d="M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z" fill="var(--dk)"/><path d="M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1z" fill="var(--hot)"/><path d="M2 2h1v1H2z" fill="#fff"/></svg>시작</a><span class="msg">나 혼자 쓰는 옷장 · 데이터는 이 브라우저에만 저장돼요</span><span class="clock" id="clock" aria-hidden="true">AUTUMN</span></div></footer>
+
+<script>
+(function(){
+  document.getElementById('nojs').remove();
+  var COLORS={ivory:['아이보리','#f3ead8'],cream:['크림','#efe2c6'],beige:['베이지','#d8c3a0'],camel:['카멜','#c19a6b'],brown:['브라운','#6b4a2f'],olive:['올리브','#6b6b3a'],khaki:['카키','#8a8455'],mustard:['머스타드','#c9a227'],terracotta:['테라코타','#b5552f'],burgundy:['버건디','#7a2e2e'],denim:['데님','#4a6a8a'],navy:['네이비','#263552'],black:['블랙','#1a1a1a'],white:['화이트','#ffffff'],gray:['그레이','#9aa3ad'],gold:['옐로골드','#c8a24a'],rosegold:['로즈골드','#c9907a'],silver:['화이트골드·실버','#c9ccd1'],red:['레드','#b3261e'],green:['그린','#2f5d45'],other:['기타','#bbb']};
+  var KEY='wardrobe.items.v1',RKEY='wardrobe.refs.v1';
+  function load(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}}
+  function save(k,v){localStorage.setItem(k,JSON.stringify(v))}
+  var items=load(KEY),refs=load(RKEY);
+  var SEED=[];
+  if(!localStorage.getItem('wardrobe.seeded.v1')){var have={};items.forEach(function(x){have[x.name]=1});SEED.forEach(function(x){if(!have[x.name])items.push(x)});save(KEY,items);localStorage.setItem('wardrobe.seeded.v1','1')}
+  var sel=document.getElementById('icolor');
+  Object.keys(COLORS).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=COLORS[k][0];sel.appendChild(o)});
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+  function renderItems(){
+    var ul=document.getElementById('items');
+    if(!items.length){ul.outerHTML='<ul class="items" id="items"><li class="empty" style="grid-column:1/-1;display:block">아직 등록한 옷이 없어요. 자주 입는 옷부터 몇 벌 넣어 보세요.</li></ul>';return}
+    ul.innerHTML=items.map(function(it,i){var c=COLORS[it.color]||COLORS.other;return '<li><span class="sw" style="background:'+c[1]+'"></span><span class="nm">'+esc(it.name)+'<small>'+esc(it.cat)+' · '+c[0]+'</small></span><button type="button" data-del="'+i+'" aria-label="삭제">삭제</button></li>'}).join('');
+  }
+  function renderMatches(){
+    document.querySelectorAll('.pieces li').forEach(function(li){
+      var old=li.querySelector('.match');if(old)old.remove();
+      var cat=li.dataset.cat,cols=li.dataset.colors.split(',');
+      var exact=items.filter(function(it){return it.cat===cat&&cols.indexOf(it.color)>-1});
+      var sameCat=items.filter(function(it){return it.cat===cat&&cols.indexOf(it.color)===-1&&['white','navy'].indexOf(it.color)===-1});
+      var m=document.createElement('span');
+      if(exact.length){m.className='match ok';m.textContent='내 옷으로 대체: '+exact.map(function(x){return x.name}).join(', ')}
+      else if(sameCat.length){m.className='match miss';m.textContent='색은 다르지만 비슷한 역할: '+sameCat.map(function(x){return x.name}).join(', ')}
+      else{m.className='match miss';m.textContent='옷장에 없음 · 구매 후보'}
+      li.appendChild(m);
+    });
+  }
+  function renderRefs(){
+    var g=document.getElementById('refgrid'),names={work:'출근',date:'데이트',weekend:'주말',formal:'하객·모임',travel:'여행',home:'집앞·운동'};
+    if(!refs.length){g.innerHTML='<p class="empty" style="grid-column:1/-1">저장한 사진이 아직 없어요.</p>';return}
+    g.innerHTML=refs.map(function(r,i){return '<figure><img src="'+esc(r.url)+'" alt="'+esc(names[r.occ]||'')+' 레퍼런스" loading="lazy" referrerpolicy="no-referrer"><figcaption><span>'+esc(names[r.occ]||'')+(r.note?' · '+esc(r.note):'')+'</span><button type="button" data-rdel="'+i+'">삭제</button></figcaption></figure>'}).join('');
+  }
+  function fixImgs(){document.querySelectorAll('.pins img,#refgrid img').forEach(function(im){function bad(){var a=im.closest('a');if(a)a.classList.add('broken');if(!im.closest('a')){var f=im.closest('figure');if(f&&!f.querySelector('.open')){var l=document.createElement('a');l.className='open';l.href=im.src;l.target='_blank';l.rel='noopener';l.textContent='사진 열기 ↗';f.insertBefore(l,im)}im.style.display='none'}}if(im.complete&&im.naturalWidth===0)bad();else im.addEventListener('error',bad)})}
+  function count(){var c=document.getElementById('count');if(c)c.textContent=items.length+'벌 보관 중';var sc=document.getElementById('statCount');if(sc)sc.textContent=items.length+'벌'}
+  function all(){renderItems();renderMatches();renderRefs();fixImgs();count()}
+
+  document.getElementById('addForm').addEventListener('submit',function(e){
+    e.preventDefault();var n=document.getElementById('iname');
+    items.push({name:n.value.trim(),cat:document.getElementById('icat').value,color:sel.value});
+    save(KEY,items);n.value='';n.focus();all();
+  });
+  document.addEventListener('click',function(e){
+    var d=e.target.closest('[data-del]');if(d){items.splice(+d.dataset.del,1);save(KEY,items);all();return}
+    var r=e.target.closest('[data-rdel]');if(r){refs.splice(+r.dataset.rdel,1);save(RKEY,refs);renderRefs();return}
+    var f=e.target.closest('.tabs button');if(f){
+      document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-pressed',b===f?'true':'false')});
+      document.querySelectorAll('.look').forEach(function(a){a.hidden=!(f.dataset.f==='all'||a.dataset.occ===f.dataset.f)});
+      document.querySelectorAll('[data-occ]').forEach(function(){});
+      var occSel=document.getElementById('rocc');if(f.dataset.f!=='all')occSel.value=f.dataset.f;
+    }
+  });
+  document.getElementById('refForm').addEventListener('submit',function(e){
+    e.preventDefault();var u=document.getElementById('rurl'),n=document.getElementById('rnote');
+    if(!/^https:\/\//.test(u.value))return;
+    refs.unshift({url:u.value.trim(),occ:document.getElementById('rocc').value,note:n.value.trim()});
+    save(RKEY,refs);u.value='';n.value='';renderRefs();fixImgs();
+  });
+  document.getElementById('exportBtn').addEventListener('click',function(){
+    var t=JSON.stringify({items:items,refs:refs,photos:photos});
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){alert('옷장 백업을 복사했어요. 메모장 등에 붙여 넣어 보관하세요.')});else prompt('아래 내용을 복사해 두세요',t);
+  });
+  document.getElementById('importBtn').addEventListener('click',function(){
+    var t=prompt('백업한 내용을 붙여 넣어 주세요');if(!t)return;
+    try{var d=JSON.parse(t);if(Array.isArray(d.items))items=d.items;if(Array.isArray(d.refs))refs=d.refs;if(d.photos&&typeof d.photos==='object'){photos=d.photos;savePhotos();looks.forEach(renderPhotos)}save(KEY,items);save(RKEY,refs);all()}catch(err){alert('백업 내용을 읽지 못했어요.')}
+  });
+  /* ===== 코디 새로고침 ===== */
+  var OCC={work:'출근',date:'데이트',weekend:'주말',formal:'하객·모임',travel:'여행',home:'집앞·운동'};
+  var V={
+  work:[
+   {t:'브라운 V넥 니트 톤온톤',p:['#6b4a2f','#c19a6b','#3e2a1e'],q:'브라운 V넥 니트 브라운 슬랙스 톤온톤',pc:[['상의','brown,camel','브라운 V넥 니트'],['하의','brown','다크 브라운 핀턱 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','brown','브라운 로퍼']],a:['골드 체인 목걸이','골드 스터드 귀걸이','토프 브라운 토트백'],w:'같은 브라운 계열을 진하기만 다르게 겹치면 몸이 길고 단정해 보여요. 목걸이로 V넥 안쪽을 채워 주세요.'},
+   {t:'버건디 가디건과 카멜 슬랙스',p:['#7a2e2e','#c19a6b','#f3ead8'],q:'버건디 가디건 카멜 슬랙스 출근',pc:[['상의','burgundy,red','버건디 라운드 가디건 (단추 잠그기)'],['하의','camel,beige','카멜 베이지 코튼 슬랙스'],['신발','brown,burgundy','브라운 미들힐 펌프스']],a:['진주 펜던트 목걸이','골드 링','블랙 숄더백'],w:'라운드 가디건은 단추를 잠가 상의처럼 입고, 목걸이를 바깥으로 꺼내 목선에 포인트를 주세요.'},
+   {t:'테라코타 니트와 브라운 슬랙스',p:['#b5552f','#6b4a2f','#f3ead8'],q:'테라코타 니트 브라운 슬랙스 출근룩',pc:[['상의','terracotta,brown,camel,red','테라코타 V넥 니트'],['하의','brown,camel','다크 브라운 스트레이트 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','brown,camel','브라운 앵클 부츠']],a:['골드 미디엄 체인 목걸이','작은 골드 후프 귀걸이','브라운 가죽 숄더백'],w:'V넥이 목선을 길게 빼 줘서 상체가 탄탄한 스트레이트 체형이 훨씬 깔끔해 보여요. 테라코타는 가을 웜의 대표색이에요.'},
+   {t:'카키 재킷과 크림 셔츠',p:['#8a8455','#efe2c6','#6b4a2f'],q:'카키 재킷 크림 셔츠 오피스룩',pc:[['아우터','khaki,olive,camel','카키 싱글 재킷'],['상의','cream,ivory,beige','크림 코튼 셔츠'],['하의','khaki,olive,brown','카키 스트레이트 팬츠'],['신발','brown','브라운 페니 로퍼']],a:['골드 버클 가죽 벨트','얇은 골드 체인 목걸이','토프 브라운 토트백'],w:'재킷과 바지를 같은 계열로 맞추면 세로 선이 길게 이어져요. 셔츠 단추 두 개를 풀어 목선을 트이게 해 주세요.'},
+   {t:'머스타드 가디건 레이어드',p:['#c9a227','#f3ead8','#6b4a2f'],q:'머스타드 가디건 브라운 슬랙스 코디',pc:[['상의','mustard,camel','머스타드 V넥 가디건'],['상의','ivory,cream','아이보리 이너 티셔츠'],['하의','brown,camel','브라운 스트레이트 슬랙스'],['신발','brown,burgundy','버건디 로퍼']],a:['골드 진주 목걸이','브라운 가죽 시계','카멜 숄더백'],w:'단추를 모두 잠근 V넥 가디건은 상의 하나처럼 보여서 깔끔해요. 머스타드는 얼굴에 생기를 주는 가을 웜 색이에요.'}],
+  date:[
+   {t:'테라코타 블라우스와 브라운 슬랙스',p:['#b5552f','#6b4a2f','#c19a6b'],q:'테라코타 블라우스 브라운 슬랙스',pc:[['상의','terracotta,red,burgundy','테라코타 새틴 블라우스'],['하의','brown,camel','다크 브라운 핀턱 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','brown','브라운 앵클 부츠']],a:['골드 후프 귀걸이','골드 체인 팔찌','코냑 미니백'],w:'은은한 광택의 테라코타가 얼굴을 화사하게 해 줘요. 블라우스는 앞만 살짝 넣어 허리선을 보여 주세요.'},
+   {t:'카멜 골지 니트와 블랙 슬랙스',p:['#c19a6b','#1a1a1a','#6b4a2f'],q:'카멜 니트 블랙 슬랙스 가죽 코트',pc:[['상의','camel,beige,brown','카멜 브라운 골지 니트'],['하의','black,brown','블랙 일자 슬랙스'],['아우터','black,brown','블랙 가죽 코트'],['신발','brown,black','브라운 롱부츠']],a:['골드 레이어드 목걸이','골드 드롭 귀걸이','블랙 미니백'],w:'얼굴 가까이에 카멜을 두고 검정은 아래와 겉에 두면 웜톤 얼굴이 또렷해 보여요.'},
+   {t:'레드 니트와 카멜 코트',p:['#b3261e','#c19a6b','#1a1a1a'],q:'레드 니트 카멜 코트 블랙 슬랙스 데이트룩',pc:[['상의','red,burgundy,terracotta','레드 V넥 니트'],['하의','black,brown','블랙 스트레이트 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','black,brown','앵클 부츠']],a:['골드 하트 펜던트 목걸이','작은 골드 스터드 귀걸이','블랙 미니 숄더백'],w:'얼굴 가까이에 레드와 카멜을 두고 검정은 아래로 내리면 화사하면서도 또렷해요.'},
+   {t:'브라운 가죽 재킷과 크림 니트',p:['#6b4a2f','#efe2c6','#c19a6b'],q:'브라운 가죽 재킷 크림 니트 카멜 슬랙스',pc:[['아우터','brown,black','브라운 가죽 재킷'],['상의','cream,ivory','크림 V넥 니트'],['하의','camel,beige','카멜 베이지 코튼 슬랙스'],['신발','brown','브라운 앵클 부츠']],a:['골드 드롭 귀걸이','골드 레이어드 목걸이','코냑 미니백'],w:'허리까지 오는 가죽 재킷은 스트레이트 체형의 허리선을 잡아 줘요. 슬랙스는 발목이 살짝 보이는 길이가 좋아요.'},
+   {t:'딥그린 니트와 카멜 슬랙스',p:['#2f5d45','#c19a6b','#6b4a2f'],q:'딥그린 니트 카멜 슬랙스 코디',pc:[['상의','green,olive,khaki','딥그린 V넥 니트'],['하의','camel,beige','카멜 스트레이트 슬랙스'],['아우터','black,brown','블랙 가죽 코트'],['신발','brown,black','브라운 앵클 부츠']],a:['볼드한 골드 링','골드 후프 귀걸이','브라운 숄더백'],w:'딥그린은 가을 웜톤의 피부를 맑아 보이게 해요. 가죽 코트로 단단한 분위기를 더해 보세요.'}],
+  weekend:[
+   {t:'오트밀 니트와 브라운 코듀로이',p:['#e2d3b8','#6b4a2f','#8a8455'],q:'오트밀 니트 브라운 코듀로이 팬츠',pc:[['상의','beige,ivory,cream','오트밀 V넥 니트'],['하의','brown,camel','브라운 코듀로이 스트레이트 팬츠'],['아우터','khaki,olive','카키 필드 재킷'],['신발','ivory,beige','아이보리 스니커즈']],a:['카키 볼캡','캔버스 토트백','골드 링'],w:'코듀로이의 결이 가을 분위기를 살려 줘요. 바지는 일자로 떨어지는 핏을 골라 주세요.'},
+   {t:'레드 니트와 데님',p:['#b3261e','#4a6a8a','#c19a6b'],q:'레드 니트 데님 카멜 코트 주말룩',pc:[['상의','red,burgundy','레드 V넥 니트'],['하의','denim','스트레이트 데님'],['아우터','camel,beige','카멜 롱 코트'],['신발','brown','브라운 로퍼']],a:['골드 하트 목걸이','토토이즈쉘 선글라스','블랙 숄더백'],w:'벽돌빛이 도는 따뜻한 레드는 가을 웜에게 잘 맞아요. 데님은 중청이 가장 무난해요.'},
+   {t:'체크 셔츠와 니트 베스트',p:['#6b4a2f','#8a8455','#4a6a8a'],q:'브라운 체크 셔츠 니트 베스트 데님 코디',pc:[['상의','brown,camel','브라운 체크 셔츠'],['상의','khaki,olive','카키 니트 베스트'],['하의','denim','스트레이트 데님'],['신발','brown','브라운 로퍼']],a:['토토이즈쉘 안경테','골드 시그넷 링','캔버스 토트백'],w:'셔츠 깃이 목선을 정리해 주고 베스트가 허리선을 잡아 줘요. 셔츠는 정사이즈로 골라 주세요.'},
+   {t:'카멜 골지 니트와 데님',p:['#c19a6b','#4a6a8a','#f3ead8'],q:'카멜 골지 니트 데님 주말룩',pc:[['상의','camel,beige,brown','카멜 골지 니트'],['하의','denim','중청 스트레이트 데님'],['아우터','black,brown','블랙 가죽 코트'],['신발','ivory,beige','아이보리 스니커즈']],a:['골드 체인 팔찌','작은 골드 후프','블랙 숄더백'],w:'얇은 골지 니트는 몸에 붙지 않게 정사이즈로 입으면 상체가 정돈돼 보여요.'},
+   {t:'올리브 슬랙스와 아이보리 니트',p:['#6b6b3a','#f3ead8','#c19a6b'],q:'올리브 슬랙스 아이보리 니트 코디',pc:[['상의','ivory,cream','아이보리 V넥 니트'],['하의','olive,khaki','올리브 핀턱 슬랙스'],['아우터','camel,beige','카멜 하프 코트'],['신발','brown','브라운 스웨이드 로퍼']],a:['골드 진주 귀걸이','브라운 가죽 벨트','카멜 크로스백'],w:'핀턱 슬랙스는 다리를 곧게 보여 줘서 스트레이트 체형에 잘 맞아요.'}],
+  formal:[
+   {t:'올리브 셋업과 크림 블라우스',p:['#6b6b3a','#efe2c6','#c8a24a'],q:'올리브 셋업 크림 블라우스 모임룩',pc:[['아우터','olive,khaki','올리브 싱글 재킷 (셋업)'],['상의','cream,ivory','크림 블라우스'],['하의','olive,khaki','올리브 스트레이트 팬츠 (셋업)'],['신발','brown,beige','브라운 펌프스']],a:['골드 드롭 귀걸이','골드 체인 목걸이','카멜 클러치'],w:'올리브 셋업은 카멜보다 조금 더 세련된 인상을 줘요. 크림 블라우스로 얼굴 쪽을 밝혀 주세요.'},
+   {t:'그레이 셔츠와 블랙 뷔스티에',p:['#9aa3ad','#1a1a1a','#c19a6b'],q:'그레이 셔츠 블랙 뷔스티에 레이어드',pc:[['상의','gray,ivory','그레이 셔츠 + 블랙 뷔스티에'],['하의','black,brown','블랙 스트레이트 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','black,brown','블랙 펌프스']],a:['골드 미디엄 체인 목걸이','골드 귀걸이','블랙 미니백'],w:'차가운 회색은 골드 목걸이와 카멜 코트를 얼굴 가까이에 두면 웜톤에도 부담 없이 어울려요.'},
+   {t:'블랙 원피스와 카멜 코트',p:['#1a1a1a','#c19a6b','#c8a24a'],q:'블랙 롱원피스 카멜 코트 하객룩',pc:[['원피스','black','블랙 롱 원피스'],['아우터','camel,beige','카멜 롱 코트'],['신발','black,brown','블랙 펌프스']],a:['존재감 있는 골드 목걸이','골드 드롭 귀걸이','블랙 미니백'],w:'검정 원피스는 골드 목걸이와 카멜 코트로 얼굴 주변을 따뜻하게 밝혀 주면 웜톤에도 잘 어울려요.'},
+   {t:'버건디 가디건과 브라운 슬랙스',p:['#7a2e2e','#6b4a2f','#c19a6b'],q:'버건디 가디건 브라운 슬랙스 모임룩',pc:[['상의','burgundy,red','버건디 가디건'],['하의','brown,camel','다크 브라운 슬랙스'],['아우터','camel,beige','카멜 롱 코트'],['신발','brown,burgundy','브라운 펌프스']],a:['진주 목걸이 (아이보리 톤)','골드 링 하나','토프 브라운 백'],w:'깊은 버건디와 브라운의 톤온톤은 차분하고 고급스러워 모임 자리에 잘 맞아요.'},
+   {t:'아이보리 블라우스와 브라운 슬랙스',p:['#f3ead8','#6b4a2f','#c9a227'],q:'아이보리 블라우스 브라운 슬랙스 하객',pc:[['상의','ivory,cream','아이보리 V넥 블라우스'],['하의','brown,camel','다크 브라운 핀턱 슬랙스'],['아우터','camel,beige','카멜 재킷'],['신발','brown,beige','누드 펌프스']],a:['골드 드롭 귀걸이','얇은 골드 목걸이','카멜 클러치'],w:'광택이 은은한 블라우스는 얼굴을 환하게 해 줘요. 핀턱 슬랙스는 다리를 곧고 길게 보여 줘요.'}],
+  travel:[
+   {t:'블랙 가죽 코트와 브라운 니트',p:['#1a1a1a','#6b4a2f','#4a6a8a'],q:'블랙 가죽 코트 브라운 니트 데님 여행',pc:[['아우터','black,brown','블랙 가죽 코트'],['상의','brown,camel','브라운 V넥 니트'],['하의','denim','스트레이트 데님'],['신발','brown,black','브라운 워커']],a:['골드 체인 목걸이','큰 숄더백','토토이즈쉘 선글라스'],w:'가죽 코트는 바람을 잘 막아 여행에 좋아요. 안에 브라운 니트를 입어 얼굴 쪽을 따뜻하게 해 주세요.'},
+   {t:'트렌치와 카멜 골지 니트',p:['#cdb48a','#c19a6b','#6b6b3a'],q:'트렌치 코트 카멜 니트 올리브 팬츠',pc:[['아우터','beige,camel','베이지 트렌치 코트'],['상의','camel,brown','카멜 골지 니트'],['하의','olive,khaki','올리브 핀턱 슬랙스'],['신발','ivory,brown','아이보리 스니커즈']],a:['카멜 버킷햇','가죽 크로스백','골드 후프'],w:'베이지, 카멜, 올리브는 모두 가을 웜의 기본색이라 어떻게 섞어도 잘 어울려요.'},
+   {t:'카멜 코트와 데님',p:['#c19a6b','#4a6a8a','#6b4a2f'],q:'카멜 코트 데님 여행룩',pc:[['아우터','camel,beige','카멜 롱 코트'],['상의','brown,camel','브라운 V넥 니트'],['하의','denim','스트레이트 데님'],['신발','ivory,beige','아이보리 스니커즈']],a:['카멜 볼캡','골드 후프 귀걸이','크로스백'],w:'오래 걸어도 편하면서 사진에 단정하게 나와요. 코트 앞을 열어 세로 선을 만들어 주세요.'},
+   {t:'카키 필드 재킷과 브라운 팬츠',p:['#8a8455','#efe2c6','#6b4a2f'],q:'카키 필드재킷 여행 코디',pc:[['아우터','khaki,olive','카키 필드 재킷'],['상의','cream,ivory','크림 티셔츠'],['하의','brown,camel','브라운 스트레이트 팬츠'],['신발','brown','브라운 워커']],a:['토토이즈쉘 선글라스','가죽 크로스백','골드 시계'],w:'주머니가 많은 필드 재킷은 여행에서 손이 자유로워요. 허리 스트링을 살짝 조여 주세요.'},
+   {t:'브라운 니트 셋업',p:['#6b4a2f','#c19a6b','#f3ead8'],q:'브라운 니트 셋업 코디',pc:[['상의','brown,camel','브라운 니트'],['하의','brown,camel','브라운 니트 스트레이트 팬츠'],['아우터','beige,camel','베이지 트렌치 코트'],['신발','ivory,brown','아이보리 스니커즈']],a:['골드 체인 목걸이','카멜 버킷햇','큰 숄더백'],w:'위아래 같은 색은 몸을 길어 보이게 하고, 니트라 이동하는 동안에도 편해요.'}],
+  home:[
+   {t:'블랙 유넥 티와 올리브 슬랙스',p:['#1a1a1a','#6b6b3a','#c8a24a'],q:'블랙 티셔츠 올리브 슬랙스 데일리',pc:[['상의','black,brown','블랙 유넥 티셔츠'],['하의','olive,khaki','올리브 카키 핀턱 슬랙스'],['신발','ivory,beige','아이보리 운동화']],a:['골드 목걸이 하나','미니 벨트백','작은 골드 귀걸이'],w:'검정 티는 골드 목걸이로 얼굴 쪽을 밝혀 주면 가을 웜에도 무겁지 않아요.'},
+   {t:'브라운 니트와 데님',p:['#6b4a2f','#4a6a8a','#f3ead8'],q:'브라운 니트 데님 편한 코디',pc:[['상의','brown,camel','브라운 니트'],['하의','denim','스트레이트 데님'],['신발','brown,ivory','브라운 로퍼']],a:['헤어집게','에코백','골드 링'],w:'편하게 입어도 니트 하나로 단정해 보여요. 데님은 발목이 보이는 길이가 깔끔해요.'},
+   {t:'딥그린 니트와 올리브 팬츠',p:['#2f5d45','#6b6b3a','#f3ead8'],q:'딥그린 니트 올리브 팬츠 편한 코디',pc:[['상의','green,olive','딥그린 니트'],['하의','olive,khaki','올리브 스트레이트 팬츠'],['신발','ivory,beige','아이보리 운동화']],a:['작은 골드 귀걸이 하나','미니 벨트백','브라운 볼캡'],w:'초록 계열 톤온톤은 편하게 입어도 정돈돼 보여요.'},
+   {t:'카멜 가디건과 베이지 스웻팬츠',p:['#c19a6b','#d8c3a0','#6b4a2f'],q:'카멜 가디건 베이지 조거 코디',pc:[['상의','camel,beige','카멜 가디건'],['하의','beige,ivory,cream','베이지 스웻팬츠'],['신발','brown,beige','브라운 스웨이드 슬리퍼']],a:['골드 링 하나','에코백','헤어집게'],w:'회색 대신 베이지 스웻팬츠를 고르면 편한 옷도 웜톤답게 보여요.'},
+   {t:'브라운 후드와 크림 조거',p:['#6b4a2f','#efe2c6','#8a8455'],q:'브라운 후드 집업 크림 조거 코디',pc:[['상의','brown,camel','브라운 후드 집업'],['하의','cream,beige,ivory','크림 조거 팬츠'],['신발','ivory,brown','아이보리 운동화']],a:['카키 볼캡','미니 크로스백','작은 골드 후프'],w:'브라운과 크림 조합은 운동 갈 때도 피부톤을 따뜻하게 살려 줘요.'}]
+  };
+  function pick(a){return a[Math.floor(Math.random()*a.length)]}
+  function mineList(v){
+    var acc=items.filter(function(x){return x.cat==='악세사리'}),bags=items.filter(function(x){return x.cat==='가방'});
+    var nk=acc.filter(function(x){return /목걸이/.test(x.name)}),er=acc.filter(function(x){return /귀걸이/.test(x.name)}),rg=acc.filter(function(x){return /링|반지/.test(x.name)});
+    var out=[];[nk,er,rg].forEach(function(g){if(g.length)out.push(pick(g).name)});
+    if(bags.length){var warm=v.pc.some(function(x){return /brown|camel|beige/.test(x[1])});var br=bags.filter(function(b){return b.color==='brown'||b.color==='camel'});out.push(pick(warm&&br.length&&Math.random()<.6?br:bags).name)}
+    if(!out.length)return '<li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li>';
+    return out.map(function(n){return '<li>'+esc(n)+'</li>'}).join('');
+  }
+  var RF_ICON='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>';
+  function rfBtn(){return '<button type="button" class="rf">'+RF_ICON+'다른 코디</button>'}
+  function linkBtns(q){var e=encodeURIComponent(q+' 데일리룩');return '<a href="https://search.naver.com/search.naver?where=image&query='+e+'" target="_blank" rel="noopener">네이버 이미지</a><a href="https://kr.pinterest.com/search/pins/?q='+e+'" target="_blank" rel="noopener">핀터레스트 한국 코디</a>'}
+  function renderVariant(v,occ){
+    return '<div><div class="tag">'+OCC[occ]+'</div><h3>'+esc(v.t)+'</h3></div>'+
+    '<div class="palette">'+v.p.map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</div>'+
+    '<div><h4>국내 레퍼런스</h4><a class="pin-find" href="https://search.naver.com/search.naver?where=image&query='+encodeURIComponent(v.q+' 데일리룩')+'" target="_blank" rel="noopener"><span class="pf-ic" aria-hidden="true"></span><span><b>네이버에서 더 보기</b><small>'+esc(v.q)+'</small></span></a></div>'+
+    '<div><h4>아이템</h4><ul class="pieces">'+v.pc.map(function(x){return '<li data-cat="'+x[0]+'" data-colors="'+x[1]+'"><span class="cat">'+x[0]+'</span>'+esc(x[2])+'</li>'}).join('')+'</ul></div>'+
+    '<div><h4>어울리는 악세사리</h4><ul class="acc">'+v.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'+
+    '<div class="mine"><h4>내 소장템으로 완성</h4><ul class="acc"><li>옷장에 악세사리와 가방을 등록하면 여기서 골라 드려요.</li></ul></div>'+
+    '<p class="why">'+esc(v.w)+'</p>'+
+    '<div class="refbtns">'+rfBtn()+linkBtns(v.q)+'</div>';
+  }
+  var PKEY='wardrobe.photos.v1',photos={};try{photos=JSON.parse(localStorage.getItem(PKEY))||{}}catch(e){photos={}}
+  function savePhotos(){try{localStorage.setItem(PKEY,JSON.stringify(photos));return true}catch(e){return false}}
+  var looks=[].slice.call(document.querySelectorAll('.look')),pool={},CTRLS=looks[0].querySelector('.ctrls').outerHTML;
+  looks.forEach(function(a){
+    var occ=a.dataset.occ,wb=a.querySelector('.wb'),rb=wb.querySelector('.refbtns');
+    rb.insertAdjacentHTML('afterbegin',rfBtn());
+    pool[occ]=pool[occ]||[];pool[occ].push({orig:wb.innerHTML,key:'o-'+occ+'-'+pool[occ].length});a._cur=pool[occ].length-1;
+  });
+  Object.keys(V).forEach(function(k){(pool[k]=pool[k]||[]);V[k].forEach(function(v){v.key='v-'+k+'-'+v.t;pool[k].push(v)})});
+  function unused(occ){var used={};looks.forEach(function(o){if(o.dataset.occ===occ)used[o._cur]=1});var c=[];for(var i=0;i<pool[occ].length;i++)if(!used[i])c.push(i);return c}
+  function show(a,j){
+    var occ=a.dataset.occ,v=pool[occ][j],wb=a.querySelector('.wb');a._cur=j;
+    wb.innerHTML=v.orig?v.orig:renderVariant(v,occ);
+    wb.querySelector('h4').textContent='국내 레퍼런스';
+    renderPhotos(a);
+    a.querySelector('.tb b').textContent='LOOK_'+('0'+a._n).slice(-2)+'.jpg';
+  }
+  // 상황마다 3개씩 채우기
+  Object.keys(OCC).forEach(function(occ){
+    var mine=looks.filter(function(a){return a.dataset.occ===occ});
+    var last=mine[mine.length-1]||looks[looks.length-1];
+    while(mine.length<3){
+      var c=unused(occ);if(!c.length)break;
+      var a=document.createElement('article');a.className='look';a.dataset.occ=occ;
+      a.innerHTML='<div class="tb"><b></b>'+CTRLS+'</div><div class="wb"></div>';
+      last.parentNode.insertBefore(a,last.nextSibling);last=a;mine.push(a);looks.push(a);
+      a._cur=-1;show(a,c[0]);
+    }
+  });
+  looks=[].slice.call(document.querySelectorAll('.look'));
+  looks.forEach(function(a,i){a._n=i+1;a.querySelector('.tb b').textContent='LOOK_'+('0'+(i+1)).slice(-2)+'.jpg';var h=a.querySelector('.wb h4');if(h)h.textContent='국내 레퍼런스';if(!a.querySelector('.myphotos'))renderPhotos(a)});
+  var PINS={"work": ["b4/1f/c3/b41fc3e54b17c7270e905593136b3dfb", "21/ec/6a/21ec6a346a185e62af433944080833f9", "33/4e/d5/334ed56cd247207ab05c1a7b4752649f", "60/64/bb/6064bb84143dc267e688d1a44c9ba4d3", "e6/2a/9f/e62a9ff4eb3544b988f81282b6700216", "09/e0/65/09e065aba4bd0fa734d5fa913038d371", "ea/c6/92/eac692c7440351d80cafc93fd27a6922", "c9/8d/50/c98d50078bde05221fa5e780a3ea7f86", "02/5c/2b/025c2be84bc6acc5020b07b6b90a9ee5"], "date": ["00/66/b2/0066b2ce83a3ccf92aacaef5f05b617f", "2c/5a/6a/2c5a6adac971f63178e553e5ccdafa2f", "7f/53/74/7f53747fc3b7fe9edf39d8aa5c5ee775", "18/64/21/186421c4d1963b268e911fde35cfd31f", "20/fb/79/20fb79ce58e91ec672e3675e59c1322f", "66/42/87/66428752d199366f678bcb8e4d59aba4", "3a/1b/38/3a1b38b8e848f79b446d8a3f0146fa23", "a0/6d/23/a06d2361133d355330cfb559493a5385", "a7/b0/b1/a7b0b1ab087a182e9eb21fe580b70abe"], "weekend": ["99/bc/9c/99bc9c29cd3a6446f411e7f133df0f15", "6e/fb/e4/6efbe4c2fdcf8f25010a158d9f8049d2", "31/db/96/31db96f01fce25bdad9a9683797f05b1", "69/c3/79/69c37905a1e7497b4ed6392c3234c8bf", "94/e7/d4/94e7d4faed3cf150f5f27709f461694a", "2f/b1/48/2fb148d58f3ccf9586b886909b2fef00", "bd/7e/57/bd7e5738fdcb0a78b1ed573b8e592f12", "ab/86/02/ab8602f2568a502b567c1f8e421e76ad", "d0/84/f0/d084f0ce99f9356bce7e208f224d208c"], "formal": ["63/04/8b/63048b634a62173b7d9402c569e75810", "88/b5/92/88b592aeff8fd0ac03de6ef7a2f89e15", "fe/2f/dd/fe2fdd6eb280fc6c35ab60acfb34fae5", "c3/73/b0/c373b04caddc1ddeae8c731ac68551d0", "91/30/4f/91304f7f7a045be44900fb7c9b432ee8", "6c/d4/95/6cd495509bca975c0e74876832536be8", "de/2b/2f/de2b2ff7371161e6769557f4053ee8da", "46/a4/23/46a4237e611867113c39f475a49c6886", "17/8c/ff/178cffc7e6feb3fd4c5ea83c610d18d8"], "travel": ["5f/38/7e/5f387e85a439a8b933183fdca3cf84f4", "44/ab/46/44ab465808039d3b1876a181097ede38", "ed/8e/14/ed8e14730c8782d09e8812b9c175ceae", "12/ed/e4/12ede4b4fed79ce69ebc17ecae18cfc3", "23/51/c3/2351c32606636f9395130c89efef54c1", "de/db/fa/dedbfa7502eb0100e6eb2f8292187360", "a1/e1/19/a1e119f30202718ec9affdb68410778e", "7c/d5/d2/7cd5d224a1aa42f5c0f1ec0b950587b4", "37/f9/3b/37f93b74d20eaf7877e2e9e6a09e60d7"], "home": ["ba/06/22/ba06221e24268a296a8059b12a809084", "06/65/2a/06652ac4b6866eed73475132f75ccb17", "13/20/6d/13206df92c2b4855d8952e92bb7e929a", "89/52/d9/8952d9cf8bcd75e40944b6570b9d1a72", "bb/d2/41/bbd241944ff361efc5a2672f749ff78d", "1f/33/f4/1f33f4d375cc6d337012ef46042005e6", "fc/27/98/fc2798f370344e3a3b8287b9e5a34017", "4f/0d/8c/4f0d8c1fae0da3f8e7fa8d9c0fcdf997", "60/bb/e4/60bbe47b5ee5dcbee7c0ccb01816fd82"]},pinOff={};
+  function addPins(a){
+    var wb=a.querySelector('.wb'),occ=a.dataset.occ,list=PINS[occ]||[],tile=wb.querySelector('.pin-find');if(!tile||!list.length)return;
+    var old=wb.querySelector('.pins.auto');if(old)old.remove();
+    var o=pinOff[occ]||0;pinOff[occ]=(o+3)%list.length;
+    var h='<div class="pins auto">';for(var i=0;i<3;i++){var u='https://i.pinimg.com/474x/'+list[(o+i)%list.length]+'.jpg';h+='<figure><a href="'+u+'" target="_blank" rel="noopener"><img src="'+u+'" alt="'+OCC[occ]+' 코디 레퍼런스 사진 '+(i+1)+'" loading="lazy" referrerpolicy="no-referrer"></a></figure>'}
+    tile.insertAdjacentHTML('beforebegin',h+'</div>');
+  }
+  function keyOf(a){return pool[a.dataset.occ][a._cur].key}
+  function renderPhotos(a){
+    addPins(a);
+    var wb=a.querySelector('.wb'),anchor=wb.querySelector('.pin-find')||wb.querySelector('.pins');if(!anchor)return;
+    var old=wb.querySelector('.myphotos');if(old)old.remove();
+    var list=photos[keyOf(a)]||[];
+    anchor.insertAdjacentHTML('afterend','<div class="myphotos"><div class="mp-grid">'+list.map(function(u,i){return '<figure><img src="'+u+'" alt="내가 넣은 레퍼런스 사진 '+(i+1)+'"><button type="button" class="mp-del" data-pdel="'+i+'" aria-label="사진 '+(i+1)+' 지우기">✕</button></figure>'}).join('')+'<label class="mp-add"><input type="file" accept="image/*" multiple><span class="mp-plus" aria-hidden="true"></span><span>사진 넣기</span></label></div>'+(list.length?'':'<p class="mp-hint">핀터레스트에서 저장한 사진을 넣으면 이 코디 창에 계속 보여요.</p>')+'</div>');
+  }
+  function shrink(file,cb){
+    var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var m=640,w=im.width,h=im.height,k=Math.min(1,m/Math.max(w,h));var c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.78))};im.onerror=function(){cb(null)};im.src=r.result};r.onerror=function(){cb(null)};r.readAsDataURL(file);
+  }
+  function addFiles(files,done){var out=[],n=files.length;if(!n)return;[].forEach.call(files,function(f){shrink(f,function(u){if(u)out.push(u);if(--n===0)done(out)})})}
+  document.addEventListener('change',function(e){
+    var inp=e.target.closest('.mp-add input');if(inp){var a=inp.closest('.look'),k=keyOf(a);
+      addFiles(inp.files,function(us){if(!us.length){alert('사진을 읽지 못했어요. 다른 사진으로 다시 해 주세요.');return}var before=(photos[k]||[]).slice();photos[k]=before.concat(us);if(!savePhotos()){photos[k]=before;alert('브라우저 저장 공간이 꽉 차서 사진을 저장하지 못했어요. 안 쓰는 사진을 지운 뒤 다시 넣어 주세요.')}renderPhotos(a)});return}
+    if(e.target.id==='rfile'){var f=e.target;addFiles(f.files,function(us){if(!us.length){alert('사진을 읽지 못했어요.');return}var occ=document.getElementById('rocc').value,note=document.getElementById('rnote').value.trim(),before=refs.slice();us.forEach(function(u){refs.unshift({url:u,occ:occ,note:note})});try{save(RKEY,refs)}catch(err){refs=before;alert('브라우저 저장 공간이 꽉 차서 사진을 저장하지 못했어요.')}f.value='';renderRefs();fixImgs()})}
+  });
+  function refresh(a){var c=unused(a.dataset.occ);if(!c.length)return;show(a,pick(c));a.classList.remove('reload');void a.offsetWidth;a.classList.add('reload')}
+  document.addEventListener('click',function(e){
+    var d=e.target.closest('[data-pdel]');if(d){var a=d.closest('.look'),k=keyOf(a);(photos[k]||[]).splice(+d.dataset.pdel,1);savePhotos();renderPhotos(a);return}
+    var b=e.target.closest('.rf');if(b){var a2=b.closest('.look');refresh(a2);renderMatches();fixImgs();var nb=a2.querySelector('.rf');if(nb)nb.focus();return}
+    if(e.target.closest('#refreshAll')){looks.forEach(function(a){if(!a.hidden)refresh(a)});renderMatches();fixImgs()}
+  });
+  all();
+  (function(){var c=document.getElementById('clock');function t(){var d=new Date(),tc=document.getElementById('topclock');if(tc)tc.textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);c.textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}if(c){t();setInterval(t,30000)}})();
+})();
+</script>
+</body>
+</html>
